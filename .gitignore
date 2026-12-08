@@ -1,0 +1,9 @@
+# 构建产物
+*.o
+*.exe
+*.d
+output/
+lib/
+
+# 本地临时文件
+TEST.txt
